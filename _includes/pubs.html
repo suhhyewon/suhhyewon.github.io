@@ -1,0 +1,12 @@
+{%- assign me = "<strong>" | append: site.author_name | append: "</strong>" %}
+<ul class="pubs">
+{%- for p in include.list %}
+  <li>
+    <h3>{{ p.title }}</h3>
+    <p class="authors">{{ p.authors | replace: site.author_name, me }}</p>
+    <p class="meta"><span>{{ p.venue }}{% if p.year != "" %} {{ p.year }}{% endif %}</span>
+      {%- if p.note %} <span class="note">{{ p.note }}</span>{% endif %}
+      {%- for l in p.links %} <a href="{{ l[1] }}">{{ l[0] }}</a>{% endfor %}</p>
+  </li>
+{%- endfor %}
+</ul>

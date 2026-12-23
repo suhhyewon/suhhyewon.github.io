@@ -1,0 +1,8 @@
+{%- if include.list and include.list.size > 0 %}
+<h2 id="{{ include.id }}">{{ include.heading }}</h2>
+<ul class="rows">
+{%- for h in include.list %}
+  <li><div class="line"><span>{{ h.title }}</span><span class="when">{{ h.when }}</span></div>{% if h.detail %}<span class="detail">{{ h.detail }}</span>{% endif %}</li>
+{%- endfor %}
+</ul>
+{%- endif %}

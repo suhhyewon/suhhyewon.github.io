@@ -1,0 +1,34 @@
+# Site-wide info. Anything left blank just doesn't show up on the page.
+title: Hyewon Suh
+native_name: ""            # e.g. your name in Hangul, shown small under your name
+description: PhD student at Georgia Tech working on LLM agents, evaluation, and post-training.
+role: PhD student, Georgia Tech
+
+email: hsuh45@gatech.edu
+links:
+  scholar: https://scholar.google.com/citations?user=frgRlicAAAAJ
+  github: ""               # https://github.com/USERNAME
+  linkedin: https://www.linkedin.com/in/hyewon-suh-49089b325/
+  x: ""
+  cv: ""                   # or just add assets/cv.pdf and the CV link appears by itself
+
+# How your name appears in author lists (it gets bolded)
+author_name: Hyewon Suh
+
+# Private visitor stats (optional; see README). Leave blank to turn off.
+goatcounter: ""            # your GoatCounter code: "ellen" for ellen.goatcounter.com
+# For Google Search Console, remove the "# " from the next two lines and paste your code:
+# webmaster_verifications:
+#   google: "PASTE_CODE"
+
+# --- You shouldn't need to touch anything below ---
+lang: en
+permalink: /blog/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude: [README.md]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

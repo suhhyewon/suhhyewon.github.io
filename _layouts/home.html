@@ -1,0 +1,42 @@
+---
+layout: default
+---
+{%- assign photo = site.static_files | where: "path", "/assets/photo.jpg" | first -%}
+{%- assign cvfile = site.static_files | where: "path", "/assets/cv.pdf" | first -%}
+<header class="intro">
+  {%- if photo %}
+  <img class="photo" src="{{ '/assets/photo.jpg' | relative_url }}" alt="{{ site.title }}" width="112" height="112">
+  {%- endif %}
+  <div>
+    <h1>{{ site.title }}</h1>
+    {%- if site.native_name != "" %}<p class="native">{{ site.native_name }}</p>{% endif %}
+    <p class="role">{{ site.role }}</p>
+    <p class="links">
+      <a href="mailto:{{ site.email }}">Email</a>
+      {%- if cvfile %} <a href="{{ '/assets/cv.pdf' | relative_url }}">CV</a>{% elsif site.links.cv != "" %} <a href="{{ site.links.cv }}">CV</a>{% endif %}
+      {%- if site.links.scholar != "" %} <a href="{{ site.links.scholar }}">Scholar</a>{% endif %}
+      {%- if site.links.github != "" %} <a href="{{ site.links.github }}">GitHub</a>{% endif %}
+      {%- if site.links.linkedin != "" %} <a href="{{ site.links.linkedin }}">LinkedIn</a>{% endif %}
+      {%- if site.links.x != "" %} <a href="{{ site.links.x }}">X</a>{% endif %}
+    </p>
+  </div>
+</header>
+
+{{ content }}
+
+{% include rows.html id="experience" heading="Experience" list=site.data.experience %}
+
+<h2 id="publications">Publications</h2>
+{% include pubs.html list=site.data.publications %}
+{%- if site.data.workshop_papers and site.data.workshop_papers.size > 0 %}
+<h3 class="sub">Workshop papers</h3>
+{% include pubs.html list=site.data.workshop_papers %}
+{%- endif %}
+{%- assign a1 = site.data.publications | map: "authors" | join: " " %}
+{%- assign a2 = "" %}{% if site.data.workshop_papers and site.data.workshop_papers.size > 0 %}{% assign a2 = site.data.workshop_papers | map: "authors" | join: " " %}{% endif %}
+{%- if a1 contains "*" or a2 contains "*" %}<p class="foot">* Equal contribution</p>{% endif %}
+
+{% include rows.html id="honors" heading="Honors" list=site.data.honors %}
+{% include rows.html id="teaching" heading="Teaching" list=site.data.teaching %}
+{% include rows.html id="education" heading="Education" list=site.data.education %}
+{% include rows.html id="talks" heading="Talks" list=site.data.talks %}
