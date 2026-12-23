@@ -1,9 +1,6 @@
 # One file per section. An empty file hides that section.
 # when: date shown on the right; title: main line; detail: smaller line (optional)
 
-- when: Aug 2024 – Present
-  title: Graduate Researcher, Georgia Tech
-  detail: With Prof. Tuo Zhao
 - when: Aug 2026 – Present
   title: Research Intern, Simular
   detail: Computer-use agents, with Prof. Xin (Eric) Wang and Dr. Jiachen Yang

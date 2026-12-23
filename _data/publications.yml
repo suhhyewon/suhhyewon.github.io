@@ -2,12 +2,6 @@
 # Optional: note (e.g. "Oral"), and any links you like (label: url).
 # Mark equal contribution with * after the name; a footnote appears automatically.
 
-- title: "VOLT: Learning Policy-Compliant Tool Use through Self-Distillation with Verifiable Feedback"
-  authors: Hyewon Suh, Yilin Zhao, Ilgee Hong, Shizhe Diao, Sungwon Jeong, Song Han, Tuo Zhao, Zhen Dong
-  venue: Under review
-  year: ""
-  note: Supported by the NVIDIA Academic Grant Program
-
 - title: "Neuro-Symbolic Computer Use: Learning Reusable Policies for Reliable and Efficient Execution"
   authors: Hyewon Suh, Thanh Minh Nguyen, Chih-Lun Lee, Darrow Hartman, Lizhao Liu, Xin Eric Wang, Ang Li, Jiachen Yang
   venue: ICLR
@@ -15,6 +9,12 @@
   note: Oral at BayLearn 2026
   links:
     Paper: https://arxiv.org/abs/2609.36927
+
+- title: "VOLT: Learning Policy-Compliant Tool Use through Self-Distillation with Verifiable Feedback"
+  authors: Hyewon Suh, Yilin Zhao, Ilgee Hong, Shizhe Diao, Sungwon Jeong, Song Han, Tuo Zhao, Zhen Dong
+  venue: Under review
+  year: ""
+  note: Supported by the NVIDIA Academic Grant Program
 
 - title: "AgentSuite: Toward More Reliable Agent Evaluation with a Component-Based Benchmark Auditing Pipeline"
   authors: Hyewon Suh*, Binfei Ji*, Seojune Lee*, Rishi Khare, Basit Khan, Hyunjun Kim, Tianyi Zhang, Venkat Krishna Srinivasan, Peter Belcak, Shizhe Diao, Pavlo Molchanov, Yingyan Celine Lin, Zhen Dong
@@ -25,16 +25,17 @@
     Paper: https://proceedings.mlr.press/v306/suh26a.html
     Code: https://github.com/Agent-Suite/AgentSuite
 
-- title: "Think Hard Only When Needed: A Hybrid Best‑of‑N and Beam Search for Efficient Test-Time Compute"
-  authors: Hyewon Suh, Chaojian Li, Cheng-Jhih Shih, Zheng Wang, Kejing Xia, Yonggan Fu, Yingyan Celine Lin
-  venue: Findings of EACL
-  year: 2026
-  links:
-    Paper: https://aclanthology.org/2026.findings-eacl.315/
-
-- title: "NeRArch-Sim: A Unified Simulator for Benchmarking and DSE of Neural Rendering Accelerators"
-  authors: Cheng-Jhih Shih, Chaojian Li, Chihao Yu, Hsuan-Chen Fang, Sixu Li, Wei-Po Hsin, Lexington Allen Whalen, Hyewon Suh, Greg Eisenhauer, Ling Liu, Yingyan Celine Lin
-  venue: ISCA
-  year: 2026
-  links:
-    Paper: https://doi.org/10.1109/ISCA66397.2026.00124
+# Not shown on the site (full list is on Google Scholar). Remove the "# " to show again.
+# - title: "Think Hard Only When Needed: A Hybrid Best‑of‑N and Beam Search for Efficient Test-Time Compute"
+#   authors: Hyewon Suh, Chaojian Li, Cheng-Jhih Shih, Zheng Wang, Kejing Xia, Yonggan Fu, Yingyan Celine Lin
+#   venue: Findings of EACL
+#   year: 2026
+#   links:
+#     Paper: https://aclanthology.org/2026.findings-eacl.315/
+#
+# - title: "NeRArch-Sim: A Unified Simulator for Benchmarking and DSE of Neural Rendering Accelerators"
+#   authors: Cheng-Jhih Shih, Chaojian Li, Chihao Yu, Hsuan-Chen Fang, Sixu Li, Wei-Po Hsin, Lexington Allen Whalen, Hyewon Suh, Greg Eisenhauer, Ling Liu, Yingyan Celine Lin
+#   venue: ISCA
+#   year: 2026
+#   links:
+#     Paper: https://doi.org/10.1109/ISCA66397.2026.00124

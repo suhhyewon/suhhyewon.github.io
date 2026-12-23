@@ -26,7 +26,7 @@ layout: default
 
 {% include rows.html id="experience" heading="Experience" list=site.data.experience %}
 
-<h2 id="publications">Publications</h2>
+<h2 id="publications">Selected publications</h2>
 {% include pubs.html list=site.data.publications %}
 {%- if site.data.workshop_papers and site.data.workshop_papers.size > 0 %}
 <h3 class="sub">Workshop papers</h3>
@@ -34,7 +34,7 @@ layout: default
 {%- endif %}
 {%- assign a1 = site.data.publications | map: "authors" | join: " " %}
 {%- assign a2 = "" %}{% if site.data.workshop_papers and site.data.workshop_papers.size > 0 %}{% assign a2 = site.data.workshop_papers | map: "authors" | join: " " %}{% endif %}
-{%- if a1 contains "*" or a2 contains "*" %}<p class="foot">* Equal contribution</p>{% endif %}
+<p class="foot">{% if a1 contains "*" or a2 contains "*" %}* Equal contribution. {% endif %}{% if site.links.scholar != "" %}Full list on <a href="{{ site.links.scholar }}">Google Scholar</a>.{% endif %}</p>
 
 {% include rows.html id="honors" heading="Honors" list=site.data.honors %}
 {% include rows.html id="teaching" heading="Teaching" list=site.data.teaching %}
